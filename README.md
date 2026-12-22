@@ -80,7 +80,10 @@ built in phases that were each reviewed before the next began.
 
 ## Results
 
-<!-- Add one or two real, non-confidential results here, e.g. "Replaced a manual spreadsheet for the referral team" or "Monthly report now takes minutes instead of hours". Remove this note before making the repo public. -->
+- **Clear priorities at a glance:** the team sees straight away which cases to settle first.
+- **Better decisions:** overdue and at-risk cases stand out, so it is clear which ones need attention.
+- **Faster reporting:** reports go out efficiently and effectively, without rebuilding them by hand.
+- **Cover letters in about 30 seconds:** a document cover letter is ready to print in around 30 seconds.
 
 ---
 
