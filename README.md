@@ -84,6 +84,7 @@ built in phases that were each reviewed before the next began.
 - **Better decisions:** overdue and at-risk cases stand out, so it is clear which ones need attention.
 - **Faster reporting:** reports go out efficiently and effectively, without rebuilding them by hand.
 - **Cover letters in about 30 seconds:** a document cover letter is ready to print in around 30 seconds.
+- **Live and ready-to-go reports for leadership:** the management dashboard gives management and the C-suite a live view, plus reports ready to share.
 
 ---
 
